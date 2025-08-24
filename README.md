@@ -1,0 +1,1 @@
+`cascade` is a systolic array compiler that takes neural network operations and generates optimized execution schedules for configurable array architectures.
